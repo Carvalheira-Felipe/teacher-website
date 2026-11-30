@@ -1,0 +1,128 @@
+---
+title: "Translations on the Coordinate Plane"
+subtitle: "An interactive high-school geometry lesson"
+---
+
+Translations move figures without turning or resizing them. Explore how horizontal and vertical movements change coordinates while keeping the figure's shape, size, and orientation.
+
+## Learning Objectives
+
+By the end of this lesson, students should be able to:
+
+- Understand translations as movements of figures on the coordinate plane.
+- Identify horizontal and vertical translations.
+- Apply translation rules to individual points and geometric figures.
+- Determine image coordinates after a translation.
+- Explain which properties remain unchanged after a translation.
+
+## What Is a Translation?
+
+A translation moves every point of a figure the same distance and in the same direction. Each point follows the same vector, so the figure slides without turning or changing size.
+
+The general rule is
+
+\[
+(x,y)\longrightarrow(x+a,y+b).
+\]
+
+Here, \(a\) is the horizontal movement and \(b\) is the vertical movement. A positive \(a\) moves points right; a negative \(a\) moves them left. A positive \(b\) moves points up; a negative \(b\) moves them down. A zero component means there is no movement in that direction.
+
+## Explore a Translation
+
+Predict where each vertex will move before changing either slider. The blue triangle is the original figure; the red triangle is its image. Arrows connect corresponding vertices and show their shared translation vector.
+
+```{=html}
+<div id="translation-tool" class="coordinate-transform-tool translation-tool" role="group" aria-label="Interactive translation visualization">
+  <div class="transform-control-panel">
+    <div class="transform-slider-control">
+      <div class="transform-slider-heading">
+        <label for="translation-a">Horizontal movement, a</label>
+        <output id="translation-a-value" for="translation-a" aria-live="polite">3</output>
+      </div>
+      <input id="translation-a" type="range" min="-10" max="10" step="1" value="3" aria-label="Horizontal translation a from negative ten to ten">
+    </div>
+    <div class="transform-slider-control">
+      <div class="transform-slider-heading">
+        <label for="translation-b">Vertical movement, b</label>
+        <output id="translation-b-value" for="translation-b" aria-live="polite">2</output>
+      </div>
+      <input id="translation-b" type="range" min="-10" max="10" step="1" value="2" aria-label="Vertical translation b from negative ten to ten">
+    </div>
+    <p class="translation-vector-readout">Translation rule: <output id="translation-rule" aria-live="polite">(x, y) → (x + 3, y + 2)</output></p>
+    <button id="translation-reset" type="button" class="btn btn-outline-secondary">Reset translation</button>
+  </div>
+
+  <p id="translation-status" class="transform-status" role="status" aria-live="polite">Adjust a and b to explore the translation.</p>
+
+  <svg class="transform-canvas" viewBox="0 0 640 640" role="img" aria-labelledby="translation-svg-title translation-svg-desc">
+    <title id="translation-svg-title">Coordinate plane showing a translated triangle</title>
+    <desc id="translation-svg-desc">A blue triangle and its red translated image appear on a labeled coordinate grid. Arrows connect corresponding vertices.</desc>
+    <defs>
+      <marker id="translation-vector-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+        <path d="M0,0 L0,6 L6,3 z" class="translation-arrowhead"></path>
+      </marker>
+    </defs>
+    <g data-role="translation-grid"></g>
+    <g data-role="translation-axes"></g>
+    <g data-role="translation-vectors"></g>
+    <g data-role="translation-shapes"></g>
+  </svg>
+
+  <div class="transform-legend" aria-label="Graph legend">
+    <span><i class="transform-legend-mark original" aria-hidden="true"></i>Original figure</span>
+    <span><i class="transform-legend-mark image" aria-hidden="true"></i>Translated image</span>
+    <span><i class="transform-legend-mark vector" aria-hidden="true"></i>Translation vector</span>
+  </div>
+
+  <div class="transform-coordinate-readout">
+    <h3>Corresponding coordinates</h3>
+    <ol id="translation-coordinates"></ol>
+  </div>
+</div>
+<script src="coordinate-geometry.js" defer></script>
+<script src="translation-tool.js" defer></script>
+<noscript><p>This interactive tool needs JavaScript enabled in your browser.</p></noscript>
+```
+
+## Guided Examples
+
+### Translate a Point
+
+Translate \(P(-2,3)\) by \((4,-1)\). Add 4 to the x-coordinate and subtract 1 from the y-coordinate:
+
+\[
+P(-2,3)\longrightarrow P'(-2+4,3-1)=P'(2,2).
+\]
+
+### Translate a Triangle
+
+Triangle \(ABC\) has vertices \(A(1,1)\), \(B(3,1)\), and \(C(2,3)\). Translate it 2 units right and 1 unit up, so the rule is \((x,y)\to(x+2,y+1)\):
+
+- \(A(1,1)\to A'(3,2)\)
+- \(B(3,1)\to B'(5,2)\)
+- \(C(2,3)\to C'(4,4)\)
+
+### Find the Rule From Corresponding Points
+
+Point \(M(-1,2)\) maps to \(M'(3,-2)\). Compare coordinates: \(3-(-1)=4\) and \(-2-2=-4\). The translation vector is \((4,-4)\), so the rule is \((x,y)\to(x+4,y-4)\).
+
+## Try It
+
+1. Predict the image of \(Q(2,-3)\) under the rule \((x,y)\to(x-5,y+2)\). Check your answer by following the same changes on the graph.
+2. Use the interactive triangle. Set \(a=-2\) and \(b=3\). Before checking the readout, calculate where each vertex will land.
+3. If an image point is \(R'(6,1)\) after the translation \((x,y)\to(x+4,y-3)\), work backward to find \(R\).
+4. Compare the side lengths and orientation of the blue and red figures. Explain what stayed the same.
+
+## What a Translation Preserves
+
+Because every point moves by the same vector, the difference between any two points stays the same. A translation therefore preserves:
+
+- Distances between points and side lengths.
+- Angle measures.
+- Shape and size.
+- Orientation; the figure does not turn or flip.
+- Parallelism; parallel sides remain parallel.
+
+Translations are useful for making repeating patterns: the same shape can be shifted across a plane while retaining its structure.
+
+[← Back to Lessons](lessons.qmd)

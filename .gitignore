@@ -6,3 +6,6 @@
 /.quarto/
 **/*.quarto_ipynb
 /_site/
+*.DS_Store
+/editor-save-test
+/ST ART/

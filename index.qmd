@@ -15,6 +15,62 @@ My goal is to create meaningful learning experiences that encourage students to 
 
 ```{=html}
 <div class="update-entry">
+  <div class="update-date">NOV 30, 2026</div>
+  <div class="update-content">
+    <strong>Completed the four-transformation lesson collection</strong>
+    <p>I added the translation and reflection lessons to the Lessons dashboard and connected all four transformations to the Geometric Transformations and Art unit. Students can now explore translations, reflections, rotations, and dilations through a consistent set of coordinate-plane lessons.</p>
+  </div>
+</div>
+
+<div class="update-entry">
+  <div class="update-date">NOV 30, 2026</div>
+  <div class="update-content">
+    <strong>Refined the PBI art gallery and field-placement reflection</strong>
+    <p>I added M. C. Escher’s <em>Relativity</em> to the unit’s visual references and reflected on what co-teaching taught me about noticing student thinking, responding to questions, and improving my instruction.</p>
+  </div>
+</div>
+
+<div class="update-entry">
+  <div class="update-date">NOV 28, 2026</div>
+  <div class="update-content">
+    <strong>Documented my Geometry field placement</strong>
+    <p>I organized my five co-taught lessons at Buchholz High School, describing their mathematical focus and the formative evidence we used. The page also brings together student artifacts and my reflection on the experience.</p>
+  </div>
+</div>
+
+<div class="update-entry">
+  <div class="update-date">NOV 26, 2026</div>
+  <div class="update-content">
+    <strong>Developed translation and reflection visualizations</strong>
+    <p>I built interactive coordinate-plane tools that let students change a translation or select a line of reflection, then compare the original and image coordinates. These lessons encourage students to predict what will happen before checking the graph.</p>
+  </div>
+</div>
+
+<div class="update-entry">
+  <div class="update-date">NOV 24, 2026</div>
+  <div class="update-content">
+    <strong>Aligned the art unit with learning goals and assessment</strong>
+    <p>I connected the unit’s objectives with Florida Geometry benchmarks, an eight-day calendar, a formative exit ticket, and the final art-project rubric. The unit asks students to explain their transformations as well as use them in a design.</p>
+  </div>
+</div>
+
+<div class="update-entry">
+  <div class="update-date">NOV 22, 2026</div>
+  <div class="update-content">
+    <strong>Strengthened the rotation and dilation explanations</strong>
+    <p>I clarified how rotation changes a point’s position relative to its center and how a dilation scales the center-to-point vector. These explanations connect the coordinate rules to the movement and size changes students see in the visualizations.</p>
+  </div>
+</div>
+
+<div class="update-entry">
+  <div class="update-date">NOV 20, 2026</div>
+  <div class="update-content">
+    <strong>Framed the transformation unit through visual art</strong>
+    <p>I organized the unit around the question, “How can we use geometric transformations to turn mathematical ideas into works of art?” Escher’s patterns, kaleidoscope designs, and an optical-illusion example give students images to observe and discuss as they begin exploring the mathematics.</p>
+  </div>
+</div>
+
+<div class="update-entry">
   <div class="update-date">OCT 20, 2026</div>
   <div class="update-content">
     <strong>Cover letter and academic summary added</strong>
@@ -74,4 +130,4 @@ Finally, I believe being a teacher means being a lifelong learner. Teaching requ
 
 ## Explore the portfolio
 
-Use the navigation above to explore my teaching profile, lesson plans, classroom reflections, and educational resources. These sections will grow as I develop and document my practice.
+Use the navigation above to explore my teaching profile, interactive mathematics lessons, and Project-Based Instruction unit. I will add classroom reflections and educational resources as those pages are ready.

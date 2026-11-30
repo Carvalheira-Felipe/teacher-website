@@ -1,6 +1,7 @@
 ---
 title: "Classroom Practice"
 subtitle: "Experiences, reflection, and growth as an educator"
+draft: true
 search: false
 ---
 

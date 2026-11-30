@@ -131,6 +131,8 @@ For a counterclockwise rotation by θ degrees around $(h,k)$, transform each poi
 **x′ = h + (x − h) cos θ − (y − k) sin θ**\
 **y′ = k + (x − h) sin θ + (y − k) cos θ**
 
+Subtracting the center gives the point's position vector relative to the center. The sine and cosine terms turn that vector by θ without changing its length; adding the center coordinates back locates the image on the original coordinate plane.
+
 ## Explore
 
 1.  Plot a triangle, then rotate it by 90°. Compare the original and image coordinates. What pattern do you notice?

@@ -1,0 +1,70 @@
+---
+title: "Project-Based Instruction"
+subtitle: "My approach to PBI and my geometry field placement"
+---
+
+::: {.pbi-page}
+
+## My Views on Project-Based Instruction
+
+I believe project-based instruction helps students see mathematics as a way to make sense of meaningful problems, not only as procedures and formulas to practice. When students explore a question, test ideas, make decisions, and work through constraints, they can connect mathematical concepts to situations beyond the classroom and understand why the learning matters. I want students to take an active role, explain and justify their reasoning, and learn from challenges along the way. Projects also give students room to make choices and approach problems differently while showing their understanding in ways that reflect their creativity.
+
+In my Geometric Transformations and Art unit, students explore translations, reflections, rotations, and dilations before using them to create original artwork. The project asks them to apply coordinate rules and geometric reasoning as they make design choices, then explain how their transformations shape the final work. I want students to experience how mathematical ideas can support artistic expression and see that the process—testing a design, making decisions, and explaining why those decisions work—is as important as reaching a correct result.
+
+## My Field Placement
+
+:::: {.school-profile}
+::: {.school-logo-panel}
+[![Buchholz High School Bobcat logo](images/pbi/buchholz-bobcat-2025.png){.school-mark}](https://www.alachuaschools.net/o/buchholz)
+:::
+
+::: {.school-profile-copy}
+I completed my field placement at [Buchholz High School (BHS)](https://www.alachuaschools.net/o/buchholz), where I had the opportunity to work with students in grades 9–12 while teaching geometry under the guidance of my mentor teacher, Ms. Putnam.
+
+:::: {.field-placement-details}
+::: {.field-detail}
+**School**
+
+[Buchholz High School (BHS)](https://www.alachuaschools.net/o/buchholz)
+:::
+
+::: {.field-detail}
+**Grade levels**
+
+9–12
+:::
+
+::: {.field-detail}
+**Subject**
+
+Geometry
+:::
+
+::: {.field-detail}
+**Mentor teacher**
+
+Ms. Putnam
+:::
+::::
+:::
+::::
+
+:::: {.about-link-grid}
+::: {.about-link-card}
+### PBI Unit
+
+Explore the unit materials, including its driving question, calendar, assessments, and launch.
+
+[Open PBI Unit →](pbi-unit.qmd)
+:::
+
+::: {.about-link-card}
+### Field Placement
+
+Read about my school placement and five co-taught Geometry lessons.
+
+[Open Field Placement →](field-placement.qmd)
+:::
+::::
+
+:::

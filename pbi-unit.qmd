@@ -1,0 +1,417 @@
+---
+title: "Geometric Transformations: Mathematics Meets Art"
+subtitle: "Project-Based Instruction · Geometry"
+search: false
+---
+
+:::: {.pbi-unit-page}
+
+::: {.pbi-unit-hero}
+**Driving Question**
+
+> How can we use geometric transformations to turn mathematical ideas into works of art?
+:::
+
+## Unit Description
+
+This unit explores the connection between geometry and visual art by allowing students to investigate how transformations can change the position, orientation, and size of figures to create meaningful designs.
+
+Through hands-on activities, visual representations, and interactive tools, students will develop an understanding of translations, reflections, rotations, and dilations.
+
+Students will apply these concepts in a final art project that demonstrates their ability to perform geometric transformations accurately and explain the mathematical reasoning behind their designs.
+
+By combining mathematical problem solving with artistic creativity, this unit encourages students to see geometry as a practical tool for understanding and creating patterns in the world around them.
+
+## Learning Objectives
+
+By the end of the unit, students will be able to:
+
+::: {.unit-objectives}
+1. Identify and describe translations, reflections, rotations, and dilations from a preimage and its image.
+2. Apply coordinate rules to points and figures, and draw the results of a sequence of two or more transformations on the coordinate plane.
+3. Explain which properties a transformation preserves or changes, including distance, angle measure, size, orientation, and similarity.
+4. Specify and represent a sequence of transformations that maps a figure onto itself or onto a congruent or similar figure.
+5. Identify reflection, rotation, and translation symmetries in figures or patterns; describe the order of symmetry when applicable and connect repeating translations to tessellations.
+6. Create an original artwork using all four transformations, then justify the mathematical choices in the design, including a transformation-based similarity claim for a pair of figures.
+:::
+
+## Relevant Standards
+
+These are the current Florida B.E.S.T. Geometry benchmarks. The benchmark statements and clarifications below follow the [Florida Department of Education's 2025 mathematics standards rule](https://web02.fldoe.org/rules/Uploads/mathematics2025%206A-1.09412.pdf).
+
+:::: {.standards-grid}
+::: {.standard-card}
+### MA.912.GR.2.1
+
+> Given a preimage and image, describe the transformation and represent the transformation algebraically using coordinates.
+
+**Benchmark clarifications**
+
+- **Clarification 1:** Instruction includes the connection of transformations to functions that take points in the plane as inputs and give other points in the plane as outputs.
+- **Clarification 2:** Transformations include translations, dilations, rotations and reflections described using words or using coordinates.
+- **Clarification 3:** Within the Geometry course, rotations are limited to 90°, 180° and 270° counterclockwise or clockwise about the center of rotation, and the centers of rotations and dilations are limited to the origin or a point on the figure.
+
+**Connection to this unit:** Students identify transformations in artwork, use coordinate rules in the four interactive lessons, and explain the transformations used in their final design. The rotation lesson permits broader exploration; benchmark-aligned practice will focus on the specified quarter-, half-, and three-quarter-turns and centers.
+:::
+
+::: {.standard-card}
+### MA.912.GR.2.3
+
+> Identify a sequence of transformations that will map a given figure onto itself or onto another congruent or similar figure.
+
+**Benchmark clarifications**
+
+- **Clarification 1:** Transformations include translations, dilations, rotations and reflections described using words or using coordinates.
+- **Clarification 2:** Within the Geometry course, figures are limited to triangles and quadrilaterals and rotations are limited to 90°, 180° and 270° counterclockwise or clockwise about the center of rotation.
+- **Clarification 3:** Instruction includes the understanding that when a figure is mapped onto itself using a reflection, it occurs over a line of symmetry.
+
+**Connection to this unit:** Students plan and show ordered transformation sequences as they develop repeated designs and map figures within their artwork.
+:::
+
+::: {.standard-card}
+### MA.912.GR.2.4
+
+> Determine symmetries of reflection, symmetries of rotation, and symmetries of translation of a geometric figure.
+
+**Benchmark clarifications**
+
+- **Clarification 1:** Instruction includes determining the order of each symmetry.
+- **Clarification 2:** Instruction includes the connection between tessellations of the plane and symmetries of translations.
+
+**Connection to this unit:** The art launch and pattern-design work invite students to identify reflection, rotation, and translation symmetry; students will describe symmetry order where applicable and connect repeating translations with tessellations.
+:::
+
+::: {.standard-card}
+### MA.912.GR.2.5
+
+> Given a geometric figure and a sequence of transformations, draw the transformed figure on a coordinate plane.
+
+**Benchmark clarifications**
+
+- **Clarification 1:** Transformations include translations, dilations, rotations and reflections described using words or using coordinates.
+- **Clarification 2:** Instruction includes two or more transformations.
+
+**Connection to this unit:** Students use the coordinate-plane lessons to construct images and include a coordinate-plane representation of a sequence in their final project.
+:::
+
+::: {.standard-card}
+### MA.912.GR.2.8
+
+> Apply an appropriate transformation to map one figure onto another to justify that the two figures are similar.
+
+**Benchmark clarification**
+
+- **Clarification 1:** Instruction includes showing that the corresponding sides are proportional, and the corresponding angles are congruent.
+
+**Connection to this unit:** Students use a dilation or another appropriate transformation to relate two figures in their artwork and justify similarity by comparing corresponding side lengths and angle measures.
+:::
+::::
+
+## Explore the Four Geometric Transformations
+
+Each lesson focuses on one transformation in the unit. Open a lesson to explore its coordinate-plane visualization and activities.
+
+:::: {.transformation-grid}
+::: {.transformation-card}
+### Translations
+
+```{=html}
+<img class="transformation-preview" src="images/lessons/translation-thumbnail.jpeg" alt="A triangle and its translated image on a coordinate grid" loading="lazy">
+```
+
+Students investigate how figures move horizontally and vertically on the coordinate plane.
+
+**Learning focus**
+
+- Understand translations as movements that preserve size and orientation.
+- Apply horizontal and vertical translations.
+- Determine the coordinates of image points.
+- Describe translations using coordinate rules.
+
+[Explore the Translations on the Coordinate Plane lesson →](translations.qmd)
+:::
+
+::: {.transformation-card}
+### Reflections
+
+```{=html}
+<img class="transformation-preview" src="images/lessons/reflection-thumbnail.svg" alt="A figure and its reflected image across a line" loading="lazy">
+```
+
+Students investigate how figures are reflected across lines.
+
+**Learning focus**
+
+- Understand reflections and symmetry.
+- Reflect figures across the coordinate axes and other lines.
+- Identify corresponding points.
+- Understand how reflections change orientation while preserving size and shape.
+
+[Explore the Reflections on the Coordinate Plane lesson →](reflections.qmd)
+:::
+
+::: {.transformation-card}
+### Rotations
+
+```{=html}
+<img class="transformation-preview" src="images/lessons/rotation-thumbnail.avif" alt="Circular arrows representing a rotation" loading="lazy">
+```
+
+Students investigate how figures rotate around a center of rotation.
+
+**Learning focus**
+
+- Understand rotations and angles.
+- Perform rotations around the origin and other centers.
+- Determine the coordinates of image points.
+- Understand the relationship between rotation angle and direction.
+
+[Explore the Rotations on the Coordinate Plane lesson →](rotations.qmd)
+:::
+
+::: {.transformation-card}
+### Dilations
+
+```{=html}
+<img class="transformation-preview" src="images/lessons/dilation-1.png" alt="Two similar triangles illustrating a dilation from a center" loading="lazy">
+```
+
+Students investigate how figures change size through scale factors.
+
+**Learning focus**
+
+- Understand scale factors.
+- Perform enlargements and reductions.
+- Investigate positive and negative scale factors where appropriate.
+- Understand how dilations change size while preserving shape.
+
+[Explore the Dilations on the Coordinate Plane lesson →](dilations.qmd)
+:::
+::::
+
+## Unit Launch: Engaging Students Through Art
+
+For my unit launch, I want to engage students by showing them how mathematics can be used to create fascinating works of art. I will begin by presenting artwork from M.C. Escher, especially his tessellations and repeating patterns, to encourage students to identify translations, reflections, and rotations. I will also show students a famous optical-illusion artwork involving a skull and the visual use of scale and geometric forms. Finally, I will introduce kaleidoscope art to demonstrate how reflections and rotations can create beautiful and symmetrical patterns. I will ask students what mathematical ideas they notice in these artworks and how they think the artists created them. This visual introduction will spark curiosity, encourage discussion, and help students understand that geometric transformations are not just mathematical rules but also powerful tools for artistic expression.
+
+### Visual References
+
+Explore the images for repeated shapes, symmetry, movement, and changes in scale. Ask students what they notice and which transformations might help explain each pattern.
+
+:::: {.artwork-gallery}
+::: {.artwork-card}
+![M.C. Escher's *Relativity*, showing figures moving along staircases oriented in different directions.](images/pbi/art/escher-relativity.jpg)
+
+**M.C. Escher — *Relativity* (1953)**
+
+How does each viewer's position change what seems to be up, down, or level? Compare this perspective puzzle with the repeated patterns in Escher's tessellations. [Learn about the artwork](https://www.escherinhetpaleis.nl/en/about-escher/masterpieces/relativity?lang=en).
+:::
+
+::: {.artwork-card}
+![M.C. Escher's *Circle Limit I*, showing a repeating pattern arranged within a circle.](images/pbi/art/escher-circle-limit-i.jpg)
+
+**M.C. Escher — *Circle Limit I***
+
+Look for repeated figures and patterns that change in size as they approach the edge.
+:::
+
+::: {.artwork-card}
+![A repeating pattern of interlocking bird-like shapes, supplied as an example for discussion.](images/pbi/art/repeating-pattern-example.jpeg)
+
+**Repeating pattern example**
+
+Which shapes repeat, and how could translations, rotations, or reflections describe the arrangement?
+:::
+
+::: {.artwork-card}
+![A colorful kaleidoscope-style design with repeated shapes arranged around a center.](images/pbi/art/kaleidoscope-pattern-1.jpeg)
+
+**Kaleidoscope pattern**
+
+Notice how the design repeats around its center. What symmetry do you see?
+:::
+
+::: {.artwork-card}
+![A colorful, radially symmetric kaleidoscope-style pattern.](images/pbi/art/kaleidoscope-pattern-2.jpeg)
+
+**Kaleidoscope pattern**
+
+How might reflections and rotations contribute to the repeated design?
+:::
+
+::: {.artwork-card}
+![A painting with an elongated skull shape that appears differently when viewed from an angle, supplied as an optical-illusion example.](images/pbi/art/anamorphic-skull-example.jpg)
+
+**Anamorphic skull illusion**
+
+Observe how viewpoint changes the appearance of the skull. What do you notice about perspective and shape?
+:::
+::::
+
+## Eight-Day Unit Calendar
+
+Expand a day to view its lesson objectives.
+
+```{=html}
+<div class="unit-calendar" aria-label="Eight-day geometric transformations unit calendar">
+  <details class="unit-day">
+    <summary><span class="day-number">Day 1</span><span class="day-topic">Introduction to Geometric Transformations</span></summary>
+    <div class="unit-day-objective"><strong>Lesson objectives</strong><p>Students will identify translations, reflections, rotations, and dilations and recognize examples of transformations in art and everyday life.</p></div>
+  </details>
+  <details class="unit-day">
+    <summary><span class="day-number">Day 2</span><span class="day-topic">Translations</span></summary>
+    <div class="unit-day-objective"><strong>Lesson objectives</strong><p>Students will apply translations on the coordinate plane and determine the coordinates of figures after horizontal and vertical movements.</p></div>
+  </details>
+  <details class="unit-day">
+    <summary><span class="day-number">Day 3</span><span class="day-topic">Reflections</span></summary>
+    <div class="unit-day-objective"><strong>Lesson objectives</strong><p>Students will reflect figures across coordinate axes and other lines, identify lines of symmetry, and describe how reflections affect figures.</p></div>
+  </details>
+  <details class="unit-day">
+    <summary><span class="day-number">Day 4</span><span class="day-topic">Rotations</span></summary>
+    <div class="unit-day-objective"><strong>Lesson objectives</strong><p>Students will explore rotations with the interactive lesson and practice 90°, 180°, and 270° clockwise or counterclockwise rotations about the origin or a point on the figure for benchmark-aligned work, then determine image coordinates.</p></div>
+  </details>
+  <details class="unit-day">
+    <summary><span class="day-number">Day 5</span><span class="day-topic">Dilations</span></summary>
+    <div class="unit-day-objective"><strong>Lesson objectives</strong><p>Students will apply dilations using different scale factors and explain how dilations change the size of figures while preserving their shape.</p></div>
+  </details>
+  <details class="unit-day">
+    <summary><span class="day-number">Day 6</span><span class="day-topic">Combining Transformations and Creating Patterns</span></summary>
+    <div class="unit-day-objective"><strong>Lesson objectives</strong><p>Students will specify and draw sequences of two or more transformations, then analyze reflection, rotation, and translation symmetries in geometric patterns. They will connect repeated translations to tessellations and describe symmetry order where applicable.</p></div>
+  </details>
+  <details class="unit-day">
+    <summary><span class="day-number">Day 7</span><span class="day-topic">Final Art Project: Design and Development</span></summary>
+    <div class="unit-day-objective"><strong>Lesson objectives</strong><p>Students will begin an original artwork using all four transformations, represent a sequence of at least two transformations on the coordinate plane, and select figures for a similarity justification using a transformation.</p></div>
+  </details>
+  <details class="unit-day">
+    <summary><span class="day-number">Day 8</span><span class="day-topic">Final Art Project: Presentation and Reflection</span></summary>
+    <div class="unit-day-objective"><strong>Lesson objectives</strong><p>Students will complete and present their artwork, explain the transformations used, justify their mathematical reasoning, and reflect on the connection between geometry and visual art.</p></div>
+  </details>
+</div>
+```
+
+## Formative Assessment: Geometric Transformations Exit Ticket
+
+**Purpose:** This formative assessment checks students' understanding of translations, reflections, rotations, dilations, coordinate rules, and a sequence of transformations. It also samples whether students can identify symmetry and connect transformations to artistic patterns.
+
+### Question 1: Identify the Transformation
+
+For each situation, identify the geometric transformation being described.
+
+- **a.** A figure slides 4 units to the right and 2 units up.
+- **b.** A figure is flipped across the y-axis.
+- **c.** A figure turns 90 degrees counterclockwise around the origin.
+- **d.** A figure is enlarged by a scale factor of 2 about the origin.
+
+### Question 2: Apply a Transformation
+
+A triangle has vertices A(1,1), B(3,1), and C(2,3). Translate the triangle 2 units to the right and 1 unit up. Write the coordinates of the new vertices.
+
+### Question 3: Connect Mathematics and Art
+
+Imagine you are designing a repeating geometric pattern for a piece of artwork.
+
+- Which transformation or transformations could you use to create your pattern?
+- Explain how those transformations would help you create your design.
+- Identify a reflection, rotation, or translation symmetry in your pattern and describe it. If you identify rotational symmetry, state its order.
+
+### Question 4: Represent a Sequence
+
+A triangle has vertices A(1,1), B(3,1), and C(2,3). Translate it 2 units to the right, then reflect the image across the y-axis. Draw the final image on the coordinate plane and describe the sequence of transformations.
+
+### Question 5: Compare Preserved Properties
+
+Compare a 90° rotation with a dilation of scale factor 2. Which of distance, angle measure, size, and orientation are preserved or changed in each transformation? Explain how you know.
+
+**How I will use the results:** I will review students' responses to identify misconceptions about the four geometric transformations, coordinate rules, sequences, and symmetry. If students struggle with a particular idea, I will provide additional examples, hands-on activities, and interactive coordinate-plane visualizations. Their responses will also show whether they can connect transformations to artistic design and will guide my instruction before the final artwork project.
+
+## Final Project: Geometry Through Art
+
+Students will create an original artwork using geometric transformations on the coordinate plane.
+
+Their artwork should demonstrate the use of:
+
+- Translations
+- Reflections
+- Rotations
+- Dilations
+
+Students will also submit a coordinate-plane drawing and a written explanation describing the transformations they used, the relevant properties they preserved or changed, and the mathematical reasoning behind their design. The drawing should show at least one sequence of two or more transformations. The explanation should identify a symmetry in the design (including its order where applicable) and use an appropriate transformation, such as a dilation with a nonzero scale factor, to relate a pair of similar figures, explaining that corresponding side lengths are proportional and corresponding angles are congruent.
+
+The project should demonstrate that students can:
+
+1. Apply geometric transformations accurately.
+2. Use coordinates and transformation rules.
+3. Combine transformations to create meaningful patterns.
+4. Explain and justify their mathematical decisions.
+5. Combine mathematical accuracy with artistic creativity.
+6. Represent a sequence of two or more transformations and identify relevant symmetry in the design.
+7. Justify that a selected pair of figures is similar by describing an appropriate transformation, proportional corresponding side lengths, and congruent corresponding angles.
+
+Creativity is important, and mathematical understanding and reasoning are equally important.
+
+### Final Project Rubric
+
+::: {.rubric-table-wrap}
+
+| Criteria | 4 — Excellent | 3 — Proficient | 2 — Developing | 1 — Beginning |
+|---|---|---|---|---|
+| Mathematical Accuracy | Transformations and coordinates are accurate throughout the project. | Most transformations are accurate, with minor errors. | Several errors indicate incomplete understanding. | Major errors indicate limited understanding. |
+| Use of Transformations | All four transformations are applied correctly and meaningfully in the design. | All four transformations are included, with minor inaccuracies. | Some transformations are missing or applied incorrectly. | Most transformations are missing or incorrectly applied. |
+| Mathematical Reasoning | Clearly explains transformation rules and accurately describes properties preserved or changed. | Explains rules and properties with generally correct reasoning. | Explanations of rules or properties are incomplete or contain misconceptions. | Explanations are missing or demonstrate limited understanding. |
+| Sequences and Symmetry | Accurately represents a sequence of two or more transformations and identifies a relevant symmetry, including its order where applicable. | Represents a sequence and identifies a symmetry with minor errors or omissions. | Sequence or symmetry explanation is incomplete or has significant errors. | Sequence and symmetry reasoning is missing or demonstrates limited understanding. |
+| Similarity Justification | Uses an appropriate transformation and correctly justifies similarity with proportional corresponding sides and congruent corresponding angles. | Gives a mostly correct transformation-based similarity justification with a minor omission. | Similarity justification is incomplete or contains misconceptions. | Similarity justification is missing or incorrect. |
+| Creativity and Artistic Design | Artwork is original, organized, and uses transformations effectively to create a meaningful pattern. | Artwork demonstrates intentional design and appropriate use of transformations. | Artwork shows some creativity but uses transformations inconsistently. | Artwork is incomplete or shows little connection between transformations and artistic design. |
+
+:::
+
+**Total Possible Score: 24 points**
+
+I will use the rubric to evaluate student understanding, provide feedback, and identify areas that may require further instruction.
+
+## Assessment Throughout the Unit
+
+:::: {.assessment-summary-grid}
+::: {.assessment-summary-card}
+### Formative Assessment
+
+Exit tickets, classroom discussions, and guided practice will help monitor students' understanding of each transformation.
+:::
+
+::: {.assessment-summary-card}
+### Summative Assessment
+
+Students will create and present a final artwork demonstrating their ability to apply all four geometric transformations accurately and explain their mathematical reasoning.
+:::
+
+::: {.assessment-summary-card}
+### Reflection
+
+Students will reflect on their learning, challenges, and how mathematics can be used as a tool for artistic expression.
+:::
+::::
+
+## Guiding Questions
+
+These questions are intended to support students' thinking about the mathematics rather than simply memorizing definitions.
+
+1. What is the difference between a translation, reflection, rotation, and dilation?
+2. What properties of a figure change or remain the same after each transformation?
+3. How can we use coordinates to perform and describe geometric transformations?
+4. Where can we find geometric transformations in everyday life, art, or nature?
+5. How can combining different transformations help us create patterns and designs?
+6. How can we explain and justify the mathematical decisions we made in our artwork?
+7. What reflection, rotation, or translation symmetries can we identify in a pattern, and how can we describe them?
+8. How can a transformation help us justify that two figures are similar?
+
+## Reflection and Self-Assessment
+
+Students can respond to these prompts through journal entries, classroom discussions, or exit tickets throughout the unit. The prompts should help them evaluate their learning, recognize challenges, and reflect on their creative decisions.
+
+1. What did you learn about geometric transformations, and which transformation do you find most challenging?
+2. How have visual representations and interactive tools helped you understand transformations?
+3. What mistakes or challenges did you encounter, and how did you overcome them?
+4. How did you use mathematical transformations to create your artwork?
+5. How has this project changed the way you see the connection between mathematics and art?
+
+[← Back to Project-Based Instruction](pbi.qmd)
+
+::::

@@ -1,6 +1,6 @@
 ---
 title: "Lessons"
-subtitle: "Explore interactive mathematics lessons and classroom-ready resources."
+subtitle: "Explore interactive mathematics lessons for the coordinate plane."
 ---
 
 ```{=html}
@@ -11,9 +11,37 @@ subtitle: "Explore interactive mathematics lessons and classroom-ready resources
 <p id="lesson-search-help" class="lesson-search-help">Search by lesson title or mathematics topic.</p>
 </div>
 
-<p id="lesson-search-status" class="lesson-search-status" role="status" aria-live="polite">Showing 2 lessons</p>
+<p id="lesson-search-status" class="lesson-search-status" role="status" aria-live="polite">Showing 4 lessons</p>
 
 <section class="lesson-grid" aria-label="Available lessons">
+<a class="lesson-card" href="translations.html" data-search="translations coordinate plane geometry vector horizontal vertical movement geometry art">
+<div class="lesson-card-thumbnail">
+<img src="images/lessons/translation-thumbnail.jpeg" alt="A triangle and its translated image shown on a coordinate grid">
+</div>
+<div class="lesson-card-content">
+<p class="lesson-card-subject">High school geometry</p>
+<h2>Translations on the Coordinate Plane</h2>
+<div class="lesson-card-dates" aria-label="Lesson dates">
+<p>Created <time datetime="2026-11-26">November 26, 2026</time></p>
+<p>Last modified <time datetime="2026-11-30">November 30, 2026</time></p>
+</div>
+<span class="lesson-card-action">Open lesson <span aria-hidden="true">→</span></span>
+</div>
+</a>
+<a class="lesson-card" href="reflections.html" data-search="reflections coordinate plane geometry mirror line symmetry flip geometry art">
+<div class="lesson-card-thumbnail">
+<img src="images/lessons/reflection-thumbnail.svg" alt="A figure and its reflected image across a line">
+</div>
+<div class="lesson-card-content">
+<p class="lesson-card-subject">High school geometry</p>
+<h2>Reflections on the Coordinate Plane</h2>
+<div class="lesson-card-dates" aria-label="Lesson dates">
+<p>Created <time datetime="2026-11-26">November 26, 2026</time></p>
+<p>Last modified <time datetime="2026-11-30">November 30, 2026</time></p>
+</div>
+<span class="lesson-card-action">Open lesson <span aria-hidden="true">→</span></span>
+</div>
+</a>
 <a class="lesson-card" href="rotations.html" data-search="rotations coordinate plane geometry high school transformations">
 <div class="lesson-card-thumbnail">
 <img src="images/lessons/rotation-thumbnail.avif" alt="Circular arrows representing a rotation">
@@ -23,7 +51,7 @@ subtitle: "Explore interactive mathematics lessons and classroom-ready resources
 <h2>Rotations on the Coordinate Plane</h2>
 <div class="lesson-card-dates" aria-label="Lesson dates">
 <p>Created <time datetime="2026-10-18">October 18, 2026</time></p>
-<p>Last modified <time datetime="2026-10-19">October 19, 2026</time></p>
+<p>Last modified <time datetime="2026-11-22">November 22, 2026</time></p>
 </div>
 <span class="lesson-card-action">Open lesson <span aria-hidden="true">→</span></span>
 </div>
@@ -37,7 +65,7 @@ subtitle: "Explore interactive mathematics lessons and classroom-ready resources
 <h2>Dilations on the Coordinate Plane</h2>
 <div class="lesson-card-dates" aria-label="Lesson dates">
 <p>Created <time datetime="2026-10-19">October 19, 2026</time></p>
-<p>Last modified <time datetime="2026-10-19">October 19, 2026</time></p>
+<p>Last modified <time datetime="2026-11-22">November 22, 2026</time></p>
 </div>
 <span class="lesson-card-action">Open lesson <span aria-hidden="true">→</span></span>
 </div>

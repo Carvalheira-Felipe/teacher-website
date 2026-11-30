@@ -112,6 +112,8 @@ For a point \(P=(x,y)\) and a center of dilation \(C=(a,b)\), the image is
 P'=C+k(P-C),\qquad x'=a+k(x-a),\qquad y'=b+k(y-b).
 \]
 
+The vector from the center to a point is multiplied by \(k\). Its length is multiplied by \(|k|\); when \(k\) is negative, its direction reverses and the image lies on the opposite side of the center.
+
 - If \(k>1\), the image is enlarged and lies farther from the center.
 - If \(0<k<1\), the image is reduced and remains on the same side of the center.
 - If \(k=1\), the image matches the original polygon.

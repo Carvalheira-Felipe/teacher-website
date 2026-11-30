@@ -1,6 +1,7 @@
 ---
 title: "Educational Resources"
 subtitle: "Activities, tools, and references for learning mathematics"
+draft: true
 search: false
 ---
 

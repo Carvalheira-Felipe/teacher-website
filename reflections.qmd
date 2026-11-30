@@ -1,0 +1,124 @@
+---
+title: "Reflections on the Coordinate Plane"
+subtitle: "An interactive high-school geometry lesson"
+---
+
+A reflection creates a mirror image of a figure across a line. Each point and its image lie on opposite sides of the line at equal perpendicular distances.
+
+## Learning Objectives
+
+By the end of this lesson, students should be able to:
+
+- Understand reflections as transformations that produce mirror images.
+- Reflect figures across the x-axis and y-axis.
+- Determine image coordinates after a reflection.
+- Identify lines of symmetry and lines of reflection.
+- Explain which properties remain unchanged after a reflection.
+- Explain why a reflection reverses orientation.
+
+## Coordinate Rules for Reflections
+
+A reflection across the **x-axis** keeps each point's x-coordinate and changes the sign of its y-coordinate:
+
+\[
+(x,y)\longrightarrow(x,-y).
+\]
+
+A reflection across the **y-axis** keeps each point's y-coordinate and changes the sign of its x-coordinate:
+
+\[
+(x,y)\longrightarrow(-x,y).
+\]
+
+The line of reflection is the perpendicular bisector of the segment joining each point to its image. That means the point and image are equally far from the line, and the connecting segment meets the line at a right angle.
+
+The interactive graph also includes reflections across two diagonal lines:
+
+- Across \(y=x\): \((x,y)\longrightarrow(y,x)\).
+- Across \(y=-x\): \((x,y)\longrightarrow(-y,-x)\).
+
+For each rule, the coordinates are exchanged, with signs determined by the line's direction.
+
+> **A reflection across the origin is not one reflection across a line.** Sending \((x,y)\) to \((-x,-y)\) is equivalent to a 180-degree rotation about the origin. It can also be made by two successive reflections across perpendicular lines.
+
+## Explore a Reflection
+
+Predict where each vertex will land before choosing a line. The blue quadrilateral is the original; the red quadrilateral is its reflected image. Dashed segments connect corresponding points, and their midpoints lie on the selected line.
+
+```{=html}
+<div id="reflection-tool" class="coordinate-transform-tool reflection-tool" role="group" aria-label="Interactive reflection visualization">
+  <div class="transform-control-panel reflection-controls">
+    <label for="reflection-line">Line of reflection</label>
+    <select id="reflection-line" class="form-select" aria-label="Select a line of reflection">
+      <option value="x-axis">x-axis</option>
+      <option value="y-axis">y-axis</option>
+      <option value="y=x">y = x</option>
+      <option value="y=-x">y = −x</option>
+    </select>
+    <output id="reflection-rule" class="reflection-rule" aria-live="polite">Rule: (x, y) → (x, −y)</output>
+    <button id="reflection-reset" type="button" class="btn btn-outline-secondary">Reset reflection</button>
+  </div>
+
+  <p id="reflection-status" class="transform-status" role="status" aria-live="polite">Choose a line and compare each point with its image.</p>
+
+  <svg class="transform-canvas" viewBox="0 0 640 640" role="img" aria-labelledby="reflection-svg-title reflection-svg-desc">
+    <title id="reflection-svg-title">Coordinate plane showing a reflected quadrilateral</title>
+    <desc id="reflection-svg-desc">A blue quadrilateral, its red mirror image, and the selected line of reflection are shown on a labeled coordinate grid. Dashed perpendicular segments connect corresponding vertices.</desc>
+    <g data-role="reflection-grid"></g>
+    <g data-role="reflection-axes"></g>
+    <g data-role="reflection-line"></g>
+    <g data-role="reflection-connectors"></g>
+    <g data-role="reflection-shapes"></g>
+  </svg>
+
+  <div class="transform-legend" aria-label="Graph legend">
+    <span><i class="transform-legend-mark original" aria-hidden="true"></i>Original figure</span>
+    <span><i class="transform-legend-mark image" aria-hidden="true"></i>Reflected image</span>
+    <span><i class="transform-legend-mark mirror" aria-hidden="true"></i>Line of reflection</span>
+    <span><i class="transform-legend-mark connector" aria-hidden="true"></i>Corresponding points</span>
+  </div>
+
+  <div class="transform-coordinate-readout">
+    <h3>Coordinates and distances from the line</h3>
+    <p>For every pair, the point and its image are the same perpendicular distance from the reflection line.</p>
+    <ol id="reflection-coordinates"></ol>
+  </div>
+</div>
+<script src="coordinate-geometry.js" defer></script>
+<script src="reflection-tool.js" defer></script>
+<noscript><p>This interactive tool needs JavaScript enabled in your browser.</p></noscript>
+```
+
+## Guided Examples
+
+### Reflect a Point Across the x-Axis
+
+Reflect \(P(3,2)\) across the x-axis. Keep x and change the sign of y: \(P(3,2)\to P'(3,-2)\). Both points are 2 units from the x-axis.
+
+### Reflect a Point Across the y-Axis
+
+Reflect \(Q(-4,1)\) across the y-axis. Change the sign of x and keep y: \(Q(-4,1)\to Q'(4,1)\). Both points are 4 units from the y-axis.
+
+### Reflect a Triangle Across the x-Axis
+
+For triangle \(A(1,1)\), \(B(3,1)\), and \(C(2,3)\), an x-axis reflection gives \(A'(1,-1)\), \(B'(3,-1)\), and \(C'(2,-3)\). Each image point is directly below its original by twice the original point's distance from the x-axis.
+
+### Determine a Line of Reflection
+
+Compare a point and its image. The midpoint of the segment between them lies on the reflection line, and the segment is perpendicular to that line. Use more than one pair to confirm the same line works for the whole figure.
+
+## Try It
+
+1. Predict the reflection of \(R(-2,5)\) across the x-axis, then use the selector to check.
+2. Reflect triangle \(A(1,1)\), \(B(3,1)\), \(C(2,3)\) across the y-axis on paper. Compare your results with the coordinate rule.
+3. Change the selected line for the interactive quadrilateral. Record the coordinates of one original vertex and its image for each line.
+4. Given \(S(2,4)\) and \(S'(4,2)\), identify a line of reflection. Explain how the midpoint and perpendicular relationship support your answer.
+5. Describe how the orientation of the figure changes even though its side lengths and angles stay the same.
+
+## What a Reflection Preserves
+
+A reflection reverses the component of a point perpendicular to the mirror line while keeping its parallel component. This is why corresponding points stay the same distance from the line and why distances and angle measures are preserved. Reflections preserve shape, size, and parallelism, but reverse orientation: a clockwise ordering of vertices becomes counterclockwise (or vice versa). A line of symmetry is a reflection line that maps a figure onto itself.
+
+When a reflected figure lands exactly on the original, the line of reflection is a line of symmetry for that figure.
+
+[← Back to Lessons](lessons.qmd)

@@ -3,9 +3,17 @@ project:
   resources:
     - rotation-tool.js
     - dilation-tool.js
+    - coordinate-geometry.js
+    - translation-tool.js
+    - reflection-tool.js
     - lessons-dashboard.js
+    - field-placement-gallery.js
     - images/lessons/rotation-thumbnail.avif
     - images/lessons/dilation-1.png
+    - images/lessons/translation-thumbnail.jpeg
+    - images/lessons/reflection-thumbnail.svg
+    - images/pbi/buchholz-bobcat-2025.png
+    - images/field-artifacts/
 
 website:
   title: "Teacher Website"
@@ -17,6 +25,8 @@ website:
         text: About
       - href: lessons.qmd
         text: Lessons
+      - href: pbi.qmd
+        text: PBI
 
 format:
   html:

@@ -1,0 +1,192 @@
+---
+title: "Field Placement"
+subtitle: "Co-taught Geometry lessons at Buchholz High School"
+search: false
+---
+
+:::: {.field-placement-page}
+
+:::: {.school-profile}
+::: {.school-logo-panel}
+[![Buchholz High School Bobcat logo](images/pbi/buchholz-bobcat-2025.png){.school-mark}](https://www.alachuaschools.net/o/buchholz)
+:::
+
+::: {.school-profile-copy}
+I completed my field placement at [Buchholz High School (BHS)](https://www.alachuaschools.net/o/buchholz), part of Alachua County Public Schools. Alongside my mentor teacher, Ms. Putnam, I co-taught five Geometry lessons with students in grades 9–12. The lessons covered geometric transformations and triangle relationships, with opportunities to examine student thinking through written work, coordinate-plane drawings, whiteboard responses, and classroom discussion.
+
+:::: {.field-placement-details}
+::: {.field-detail}
+**School**
+
+[Buchholz High School (BHS)](https://www.alachuaschools.net/o/buchholz)
+:::
+
+::: {.field-detail}
+**District**
+
+Alachua County Public Schools
+:::
+
+::: {.field-detail}
+**Grade levels**
+
+9–12
+:::
+
+::: {.field-detail}
+**Subject**
+
+Geometry
+:::
+
+::: {.field-detail}
+**Mentor teacher**
+
+Ms. Putnam
+:::
+::::
+:::
+::::
+
+## Co-Taught Lessons
+
+All five lessons below were co-taught with my mentor teacher. Each entry describes the mathematical focus and the formative evidence we used to check students’ thinking.
+
+:::: {.field-lessons-grid}
+::: {.field-lesson-card}
+<div class="field-lesson-meta">Week 8 · Co-taught</div>
+
+### 1. Transformations: Rotations
+
+Students explored rotations of 90°, 180°, and 270° in the Cartesian plane, plotted points, identified image coordinates, and considered centers at the origin and at another point. We introduced quarter turns through familiar examples such as clocks, then discussed coordinate patterns, preservation of shape and size, and applications such as Ferris wheels, ceiling fans, and doorknobs.
+
+**Mathematical focus:** Rotation angle and direction; centers of rotation; coordinate patterns; properties preserved by rotations.
+
+**Formative evidence:** We reviewed the rotation worksheet and students’ explanations of transformed coordinates. Their plotted figures and written reasoning helped us check whether they could apply rotations and describe how coordinates changed.
+
+**Standards listed in the lesson plan:** MA.912.GR.2.5 · MA.912.GR.2.4
+:::
+
+::: {.field-lesson-card}
+<div class="field-lesson-meta">Week 9 · Co-taught</div>
+
+### 2. Rotation and Dilation in the Coordinate Plane
+
+This lesson focused on dilations while reviewing rotations. Students used visual models and a dilation visualization tool to explore enlargements and reductions, understand the origin-centered rule \((x,y)\mapsto(kx,ky)\), and compare dilations with rotations. M. C. Escher’s *Print Gallery* introduced discussion of repeating patterns and transformations; resizing images, maps, and blueprints provided real-world contexts.
+
+**Mathematical focus:** Scale factors; enlargements and reductions; image coordinates; dilation from the origin; comparison with rotations.
+
+**Formative evidence:** We reviewed the dilation worksheet and students’ graphing. This work helped us assess their use of scale factors, graphing of image figures, identification of the center of dilation, and mathematical explanations.
+
+**Standards listed in the lesson plan:** MA.912.GR.2.5 · MA.8.GR.2.2
+:::
+
+::: {.field-lesson-card}
+<div class="field-lesson-meta">Week 10 · Co-taught</div>
+
+### 3. Whiteboard Review: Transformations
+
+Students used individual whiteboards to solve polygon problems involving translations, reflections, rotations, and dilations. They identified rules connecting figures, explained and justified answers, and compared solution strategies. The review emphasized active participation and visual reasoning, including checking for common confusions about reflection axes, rotation direction, and dilation scale factors.
+
+**Mathematical focus:** Applying and identifying the four transformations; interpreting rules from pairs of figures; explaining reasoning and checking common errors.
+
+**Formative evidence:** We observed whiteboard responses and listened to students’ explanations during discussion. Seeing their work in real time helped us notice misconceptions, give immediate feedback, and decide what needed further review.
+
+**Standards listed in the lesson plan:** MA.912.GR.2.5 · MA.8.GR.2.2
+:::
+
+::: {.field-lesson-card}
+<div class="field-lesson-meta">Week 11 · Co-taught</div>
+
+### 4. Triangle Theorems, Congruence, and Similarity
+
+Students worked with triangle relationships and criteria for congruence and similarity, including SSS, SAS, ASA, AAS, HL, and AA as appropriate to each problem. The lesson also addressed the Triangle Sum Theorem, the Exterior Angle Theorem, corresponding sides and angles, and writing explanations supported by evidence. My role in this co-taught lesson included presenting the bell-ringer problem and helping students during classwork.
+
+**Mathematical focus:** Triangle angle relationships; congruence and similarity criteria; corresponding parts; evidence-based explanations. SSA is not treated as a general congruence criterion because it can produce the ambiguous case.
+
+**Formative evidence:** We used bell-ringer problems involving triangle angle equations, along with students’ responses and questions during classwork, to check their understanding of angle relationships and identify where further support was needed.
+
+**Standards listed in the field placement action plan:** MA.912.GR.1.3 · MA.912.GR.1.2
+:::
+
+::: {.field-lesson-card}
+<div class="field-lesson-meta">Co-taught</div>
+
+### 5. Isosceles and Equilateral Triangles
+
+Students explored properties of isosceles and equilateral triangles, including how equal side lengths relate to equal angle measures, and applied those relationships to geometry problems.
+
+**Mathematical focus:** Side-angle relationships in isosceles and equilateral triangles; applying special triangle properties.
+
+**Formative evidence:** During guided practice and class discussion, we used students’ responses and explanations to check their reasoning about the relationships between sides and angles and determine when clarification was needed.
+:::
+::::
+
+## Formative Assessment and Instructional Decisions
+
+Formative assessment was part of our teaching process, not only a way to assign grades. Across the five co-taught lessons, we gathered evidence from:
+
+- Rotation and dilation worksheets and students’ coordinate-plane drawings.
+- Individual whiteboard responses during the transformations review.
+- Bell-ringer problems on triangle angle relationships.
+- Students’ explanations, questions, and responses during classwork, guided practice, and discussion.
+
+We used these observations and student work to monitor understanding, notice misconceptions as they arose, provide feedback and clarification, and revisit concepts when students needed more support. Asking students to explain their reasoning also helped us look beyond an answer and consider how they were thinking about the mathematics. These are instructional uses of the evidence; this page does not claim particular assessment scores or learning outcomes.
+
+## Reflection on My Field Placement
+
+Co-teaching these Geometry lessons helped me see how important it is to make student thinking visible. Worksheets, coordinate-plane drawings, whiteboard responses, and class discussion gave us different ways to listen for students’ reasoning and notice when an idea needed more explanation. I learned to value questions and mistakes as useful parts of learning because they can show us what students are thinking and where instruction may need to pause or adjust.
+
+I also learned that a lesson plan is a guide, while teaching requires paying attention to the students in front of you. Working alongside my mentor teacher and teaching partner showed me the value of coordinating our support, listening to student questions, and helping students explain their mathematical decisions. As I continue preparing to teach, I want to reflect on these experiences, improve my explanations, and design lessons that give students room to explore, share ideas, and build their own understanding.
+
+## Student Artifacts
+
+The gallery below shares examples of student work collected during my Geometry field placement. The images show students’ written work and mathematical representations from the lessons.
+
+<div class="artifact-gallery" role="group" aria-label="Student artifact photo gallery">
+  <button class="artifact-gallery-arrow previous" type="button" aria-label="Scroll to previous student artifacts" aria-controls="artifact-track">‹</button>
+  <div id="artifact-track" class="artifact-track" role="region" aria-label="Student artifacts; scroll horizontally or use the arrow buttons" tabindex="0">
+
+```{r}
+#| results: asis
+#| echo: false
+artifact_sources <- sort(list.files("ST ART", pattern = "\\.(heic|heif|jpe?g|png)$", ignore.case = TRUE, full.names = TRUE))
+artifact_assets <- if (length(artifact_sources) > 0) {
+  file.path("images", "field-artifacts", paste0(tools::file_path_sans_ext(basename(artifact_sources)), ".jpg"))
+} else {
+  sort(list.files("images/field-artifacts", pattern = "\\.jpe?g$", ignore.case = TRUE, full.names = TRUE))
+}
+missing_assets <- artifact_assets[!file.exists(artifact_assets)]
+if (length(missing_assets) > 0) {
+  stop("Missing browser-ready artifact images: ", paste(missing_assets, collapse = ", "))
+}
+if (length(artifact_assets) == 0) {
+  stop("No browser-ready student artifact images were found.")
+}
+for (i in seq_along(artifact_assets)) {
+  label <- sprintf("Student Artifact %d", i)
+  asset <- gsub(" ", "%20", artifact_assets[[i]], fixed = TRUE)
+  cat(sprintf(
+    '<figure class="artifact-slide"><button class="artifact-open" type="button" data-image="%s" data-label="%s" aria-label="View full-size %s"><img src="%s" alt="%s" loading="lazy"><span class="artifact-zoom-hint" aria-hidden="true">View larger</span></button><figcaption>%s</figcaption></figure>\n',
+    asset, label, label, asset, label, label
+  ))
+}
+```
+
+  </div>
+  <button class="artifact-gallery-arrow next" type="button" aria-label="Scroll to next student artifacts" aria-controls="artifact-track">›</button>
+</div>
+
+<dialog class="artifact-lightbox" aria-labelledby="artifact-lightbox-label">
+<div class="artifact-lightbox-bar">
+<p id="artifact-lightbox-label"></p>
+<button class="artifact-lightbox-close" type="button" aria-label="Close enlarged image">Close</button>
+</div>
+<img class="artifact-lightbox-image" src="" alt="">
+</dialog>
+
+<script src="field-placement-gallery.js" defer></script>
+
+[← Back to Project-Based Instruction](pbi.qmd)
+
+::::
