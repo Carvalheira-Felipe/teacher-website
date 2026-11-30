@@ -112,39 +112,74 @@
     "text": "MAA 4102 — Intro to Real Analysis 1\nMAT 3503 — Functions and Modeling\nSTA 4211 — Design of Experiments\nSMT 3664 — PBI"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Welcome!",
+    "objectID": "reflections.html",
+    "href": "reflections.html",
+    "title": "Reflections on the Coordinate Plane",
     "section": "",
-    "text": "Welcome to my teaching website! This is a space where I share my teaching philosophy, educational resources, classroom activities, and reflections on my development as an educator.\nMy goal is to create meaningful learning experiences that encourage students to explore ideas, ask questions, make connections, and develop confidence in their mathematical abilities. I hope this website provides a glimpse into my approach to teaching and my commitment to helping every student learn."
+    "text": "A reflection creates a mirror image of a figure across a line. Each point and its image lie on opposite sides of the line at equal perpendicular distances."
   },
   {
-    "objectID": "index.html#whats-new",
-    "href": "index.html#whats-new",
-    "title": "Welcome!",
-    "section": "What’s New?",
-    "text": "What’s New?\n\n  OCT 20, 2026\n  \n    Cover letter and academic summary added\n    Added dedicated Cover Letter and Academic Summary pages, linked from the About page.\n  \n\n\n\n  OCT 19, 2026\n  \n    Lesson 2 added\n    Added the Dilations on the Coordinate Plane interactive lesson to the Lessons page.\n  \n\n\n\n  OCT 19, 2026\n  \n    Welcome and résumé pages updated\n    Refreshed the Welcome and résumé pages with recent updates to my teaching portfolio.\n  \n\n\n\n  OCT 18, 2026\n  \n    First lesson added\n    Published a lesson with resources and activities for students.\n  \n\n\n\n  OCT 18, 2026\n  \n    Website launched\n    Created the homepage and introduced my teaching philosophy."
+    "objectID": "reflections.html#learning-objectives",
+    "href": "reflections.html#learning-objectives",
+    "title": "Reflections on the Coordinate Plane",
+    "section": "Learning Objectives",
+    "text": "Learning Objectives\nBy the end of this lesson, students should be able to:\n\nUnderstand reflections as transformations that produce mirror images.\nReflect figures across the x-axis and y-axis.\nDetermine image coordinates after a reflection.\nIdentify lines of symmetry and lines of reflection.\nExplain which properties remain unchanged after a reflection.\nExplain why a reflection reverses orientation."
   },
   {
-    "objectID": "index.html#teaching-philosophy",
-    "href": "index.html#teaching-philosophy",
-    "title": "Welcome!",
-    "section": "Teaching Philosophy",
-    "text": "Teaching Philosophy\nI believe students develop a lasting understanding of mathematics when they actively explore ideas, make connections, and construct their own understanding rather than simply memorize procedures or receive answers. Mathematics should be more than finding the correct solution; it should involve understanding why something works, recognizing patterns, asking questions, and thinking critically. I want students to see mathematics as a process of exploration and discovery in which their reasoning is just as important as their answers.\nI also believe learning is most effective when students are actively involved in the educational process. Every student brings different experiences, interests, and ways of thinking into the classroom, and these differences can enrich the learning experience. Through visualization, hands-on activities, mathematical models, and classroom discussions, students can approach concepts from different perspectives and learn from one another. I want to connect mathematics to students’ everyday lives and real-world situations so they can recognize its relevance beyond the classroom. By encouraging collaboration, curiosity, and the exchange of ideas, I hope to create an environment where students feel comfortable sharing their thinking, making mistakes, and learning from their experiences.\nFinally, I believe education should prepare students not only to understand academic content but also to become independent thinkers who can question assumptions and solve meaningful problems. Learning should encourage students to look beyond memorized rules and develop the confidence to approach unfamiliar situations. I value a flexible learning environment where students have opportunities to explore their interests, express their ideas, and develop their own perspectives. Ultimately, my teaching philosophy is centered on creating meaningful learning experiences that help students develop mathematical understanding, curiosity, and the ability to apply what they learn to the world around them."
+    "objectID": "reflections.html#coordinate-rules-for-reflections",
+    "href": "reflections.html#coordinate-rules-for-reflections",
+    "title": "Reflections on the Coordinate Plane",
+    "section": "Coordinate Rules for Reflections",
+    "text": "Coordinate Rules for Reflections\nA reflection across the x-axis keeps each point’s x-coordinate and changes the sign of its y-coordinate:\n[ (x,y)(x,-y). ]\nA reflection across the y-axis keeps each point’s y-coordinate and changes the sign of its x-coordinate:\n[ (x,y)(-x,y). ]\nThe line of reflection is the perpendicular bisector of the segment joining each point to its image. That means the point and image are equally far from the line, and the connecting segment meets the line at a right angle.\nThe interactive graph also includes reflections across two diagonal lines:\n\nAcross (y=x): ((x,y)(y,x)).\nAcross (y=-x): ((x,y)(-y,-x)).\n\nFor each rule, the coordinates are exchanged, with signs determined by the line’s direction.\n\nA reflection across the origin is not one reflection across a line. Sending ((x,y)) to ((-x,-y)) is equivalent to a 180-degree rotation about the origin. It can also be made by two successive reflections across perpendicular lines."
   },
   {
-    "objectID": "index.html#my-role-as-a-teacher",
-    "href": "index.html#my-role-as-a-teacher",
-    "title": "Welcome!",
-    "section": "My Role as a Teacher",
-    "text": "My Role as a Teacher\nI see my role as a teacher as a facilitator of learning who guides students as they explore ideas and develop their understanding. Rather than simply providing answers, I want to encourage students to ask questions, explain their reasoning, and discover solutions through exploration. I believe asking thoughtful questions can be just as important as explaining a concept because it encourages students to reflect on their thinking and make connections independently. My responsibility is to create opportunities for students to engage with mathematics actively while providing the guidance and support they need to succeed.\nAnother important part of my role is recognizing that students have different needs, experiences, and ways of learning. I want to remain flexible in my instruction and adapt my teaching strategies to help students overcome difficulties and develop confidence in their abilities. This means providing clear explanations, using different representations, encouraging collaboration, and addressing misconceptions when they arise. Although I value student independence, I also understand the importance of structure and guidance in the learning process. My goal is to find a balance between allowing students to explore ideas on their own and providing the support they need to develop a deeper understanding of mathematical concepts.\nFinally, I believe being a teacher means being a lifelong learner. Teaching requires continuous reflection, patience, and a willingness to recognize when something is not working. I want to evaluate my lessons, learn from my mistakes, listen to student feedback, and improve my instructional strategies over time. I also want to build a classroom environment where students feel respected, supported, and confident enough to take intellectual risks. Ultimately, I see my role as helping students become independent and critical thinkers who understand that mistakes are part of learning and that challenges are opportunities for growth. I want my students to leave my classroom not only with stronger mathematical skills but also with the confidence and curiosity to continue learning beyond school."
+    "objectID": "reflections.html#explore-a-reflection",
+    "href": "reflections.html#explore-a-reflection",
+    "title": "Reflections on the Coordinate Plane",
+    "section": "Explore a Reflection",
+    "text": "Explore a Reflection\nPredict where each vertex will land before choosing a line. The blue quadrilateral is the original; the red quadrilateral is its reflected image. Dashed segments connect corresponding points, and their midpoints lie on the selected line.\n\n  \n    Line of reflection\n    \n      x-axis\n      y-axis\n      y = x\n      y = −x\n    \n    Rule: (x, y) → (x, −y)\n    Reset reflection\n  \n\n  Choose a line and compare each point with its image.\n\n  \n    Coordinate plane showing a reflected quadrilateral\n    A blue quadrilateral, its red mirror image, and the selected line of reflection are shown on a labeled coordinate grid. Dashed perpendicular segments connect corresponding vertices.\n    \n    \n    \n    \n    \n  \n\n  \n    Original figure\n    Reflected image\n    Line of reflection\n    Corresponding points\n  \n\n  \n    Coordinates and distances from the line\n    For every pair, the point and its image are the same perpendicular distance from the reflection line.\n    \n  \n\n\n\nThis interactive tool needs JavaScript enabled in your browser."
   },
   {
-    "objectID": "index.html#explore-the-portfolio",
-    "href": "index.html#explore-the-portfolio",
-    "title": "Welcome!",
-    "section": "Explore the portfolio",
-    "text": "Explore the portfolio\nUse the navigation above to explore my teaching profile, lesson plans, classroom reflections, and educational resources. These sections will grow as I develop and document my practice."
+    "objectID": "reflections.html#guided-examples",
+    "href": "reflections.html#guided-examples",
+    "title": "Reflections on the Coordinate Plane",
+    "section": "Guided Examples",
+    "text": "Guided Examples\n\nReflect a Point Across the x-Axis\nReflect (P(3,2)) across the x-axis. Keep x and change the sign of y: (P(3,2)P’(3,-2)). Both points are 2 units from the x-axis.\n\n\nReflect a Point Across the y-Axis\nReflect (Q(-4,1)) across the y-axis. Change the sign of x and keep y: (Q(-4,1)Q’(4,1)). Both points are 4 units from the y-axis.\n\n\nReflect a Triangle Across the x-Axis\nFor triangle (A(1,1)), (B(3,1)), and (C(2,3)), an x-axis reflection gives (A’(1,-1)), (B’(3,-1)), and (C’(2,-3)). Each image point is directly below its original by twice the original point’s distance from the x-axis.\n\n\nDetermine a Line of Reflection\nCompare a point and its image. The midpoint of the segment between them lies on the reflection line, and the segment is perpendicular to that line. Use more than one pair to confirm the same line works for the whole figure."
+  },
+  {
+    "objectID": "reflections.html#try-it",
+    "href": "reflections.html#try-it",
+    "title": "Reflections on the Coordinate Plane",
+    "section": "Try It",
+    "text": "Try It\n\nPredict the reflection of (R(-2,5)) across the x-axis, then use the selector to check.\nReflect triangle (A(1,1)), (B(3,1)), (C(2,3)) across the y-axis on paper. Compare your results with the coordinate rule.\nChange the selected line for the interactive quadrilateral. Record the coordinates of one original vertex and its image for each line.\nGiven (S(2,4)) and (S’(4,2)), identify a line of reflection. Explain how the midpoint and perpendicular relationship support your answer.\nDescribe how the orientation of the figure changes even though its side lengths and angles stay the same."
+  },
+  {
+    "objectID": "reflections.html#what-a-reflection-preserves",
+    "href": "reflections.html#what-a-reflection-preserves",
+    "title": "Reflections on the Coordinate Plane",
+    "section": "What a Reflection Preserves",
+    "text": "What a Reflection Preserves\nA reflection reverses the component of a point perpendicular to the mirror line while keeping its parallel component. This is why corresponding points stay the same distance from the line and why distances and angle measures are preserved. Reflections preserve shape, size, and parallelism, but reverse orientation: a clockwise ordering of vertices becomes counterclockwise (or vice versa). A line of symmetry is a reflection line that maps a figure onto itself.\nWhen a reflected figure lands exactly on the original, the line of reflection is a line of symmetry for that figure.\n← Back to Lessons"
+  },
+  {
+    "objectID": "pbi.html",
+    "href": "pbi.html",
+    "title": "Project-Based Instruction",
+    "section": "",
+    "text": "I believe project-based instruction helps students see mathematics as a way to make sense of meaningful problems, not only as procedures and formulas to practice. When students explore a question, test ideas, make decisions, and work through constraints, they can connect mathematical concepts to situations beyond the classroom and understand why the learning matters. I want students to take an active role, explain and justify their reasoning, and learn from challenges along the way. Projects also give students room to make choices and approach problems differently while showing their understanding in ways that reflect their creativity.\nIn my Geometric Transformations and Art unit, students explore translations, reflections, rotations, and dilations before using them to create original artwork. The project asks them to apply coordinate rules and geometric reasoning as they make design choices, then explain how their transformations shape the final work. I want students to experience how mathematical ideas can support artistic expression and see that the process—testing a design, making decisions, and explaining why those decisions work—is as important as reaching a correct result.\n\n\n\n\n\n\n\n\nBuchholz High School Bobcat logo\n\n\n\n\nI completed my field placement at Buchholz High School (BHS), where I had the opportunity to work with students in grades 9–12 while teaching geometry under the guidance of my mentor teacher, Ms. Putnam.\n\n\nSchool\nBuchholz High School (BHS)\n\n\nGrade levels\n9–12\n\n\nSubject\nGeometry\n\n\nMentor teacher\nMs. Putnam\n\n\n\n\n\n\n\nExplore the unit materials, including its driving question, calendar, assessments, and launch.\nOpen PBI Unit →\n\n\n\nRead about my school placement and five co-taught Geometry lessons.\nOpen Field Placement →"
+  },
+  {
+    "objectID": "pbi.html#my-views-on-project-based-instruction",
+    "href": "pbi.html#my-views-on-project-based-instruction",
+    "title": "Project-Based Instruction",
+    "section": "",
+    "text": "I believe project-based instruction helps students see mathematics as a way to make sense of meaningful problems, not only as procedures and formulas to practice. When students explore a question, test ideas, make decisions, and work through constraints, they can connect mathematical concepts to situations beyond the classroom and understand why the learning matters. I want students to take an active role, explain and justify their reasoning, and learn from challenges along the way. Projects also give students room to make choices and approach problems differently while showing their understanding in ways that reflect their creativity.\nIn my Geometric Transformations and Art unit, students explore translations, reflections, rotations, and dilations before using them to create original artwork. The project asks them to apply coordinate rules and geometric reasoning as they make design choices, then explain how their transformations shape the final work. I want students to experience how mathematical ideas can support artistic expression and see that the process—testing a design, making decisions, and explaining why those decisions work—is as important as reaching a correct result."
+  },
+  {
+    "objectID": "pbi.html#my-field-placement",
+    "href": "pbi.html#my-field-placement",
+    "title": "Project-Based Instruction",
+    "section": "",
+    "text": "Buchholz High School Bobcat logo\n\n\n\n\nI completed my field placement at Buchholz High School (BHS), where I had the opportunity to work with students in grades 9–12 while teaching geometry under the guidance of my mentor teacher, Ms. Putnam.\n\n\nSchool\nBuchholz High School (BHS)\n\n\nGrade levels\n9–12\n\n\nSubject\nGeometry\n\n\nMentor teacher\nMs. Putnam\n\n\n\n\n\n\n\nExplore the unit materials, including its driving question, calendar, assessments, and launch.\nOpen PBI Unit →\n\n\n\nRead about my school placement and five co-taught Geometry lessons.\nOpen Field Placement →"
   },
   {
     "objectID": "resume.html",
@@ -214,7 +249,7 @@
     "href": "rotations.html#what-to-notice",
     "title": "Rotations on the Coordinate Plane",
     "section": "What to notice",
-    "text": "What to notice\nA rotation turns every point through the same angle about a fixed center. In this tool, you choose the center \\((h,k)\\). Each vertex stays the same distance from that center, and the polygon keeps its side lengths and angle measures.\nFor a counterclockwise rotation by θ degrees around \\((h,k)\\), transform each point using:\nx′ = h + (x − h) cos θ − (y − k) sin θ\ny′ = k + (x − h) sin θ + (y − k) cos θ"
+    "text": "What to notice\nA rotation turns every point through the same angle about a fixed center. In this tool, you choose the center \\((h,k)\\). Each vertex stays the same distance from that center, and the polygon keeps its side lengths and angle measures.\nFor a counterclockwise rotation by θ degrees around \\((h,k)\\), transform each point using:\nx′ = h + (x − h) cos θ − (y − k) sin θ\ny′ = k + (x − h) sin θ + (y − k) cos θ\nSubtracting the center gives the point’s position vector relative to the center. The sine and cosine terms turn that vector by θ without changing its length; adding the center coordinates back locates the image on the original coordinate plane."
   },
   {
     "objectID": "rotations.html#explore",
@@ -231,11 +266,46 @@
     "text": "Learning goals\n\nPlot and identify vertices of a polygon on the coordinate plane.\nDescribe and model a rotation by its angle and center.\nCompare coordinates before and after a rotation and explain how the transformation preserves distance and angle measure."
   },
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Welcome!",
+    "section": "",
+    "text": "Welcome to my teaching website! This is a space where I share my teaching philosophy, educational resources, classroom activities, and reflections on my development as an educator.\nMy goal is to create meaningful learning experiences that encourage students to explore ideas, ask questions, make connections, and develop confidence in their mathematical abilities. I hope this website provides a glimpse into my approach to teaching and my commitment to helping every student learn."
+  },
+  {
+    "objectID": "index.html#whats-new",
+    "href": "index.html#whats-new",
+    "title": "Welcome!",
+    "section": "What’s New?",
+    "text": "What’s New?\n\n  NOV 30, 2026\n  \n    Completed the four-transformation lesson collection\n    I added the translation and reflection lessons to the Lessons dashboard and connected all four transformations to the Geometric Transformations and Art unit. Students can now explore translations, reflections, rotations, and dilations through a consistent set of coordinate-plane lessons.\n  \n\n\n\n  NOV 30, 2026\n  \n    Refined the PBI art gallery and field-placement reflection\n    I added M. C. Escher’s Relativity to the unit’s visual references and reflected on what co-teaching taught me about noticing student thinking, responding to questions, and improving my instruction.\n  \n\n\n\n  NOV 28, 2026\n  \n    Documented my Geometry field placement\n    I organized my five co-taught lessons at Buchholz High School, describing their mathematical focus and the formative evidence we used. The page also brings together student artifacts and my reflection on the experience.\n  \n\n\n\n  NOV 26, 2026\n  \n    Developed translation and reflection visualizations\n    I built interactive coordinate-plane tools that let students change a translation or select a line of reflection, then compare the original and image coordinates. These lessons encourage students to predict what will happen before checking the graph.\n  \n\n\n\n  NOV 24, 2026\n  \n    Aligned the art unit with learning goals and assessment\n    I connected the unit’s objectives with Florida Geometry benchmarks, an eight-day calendar, a formative exit ticket, and the final art-project rubric. The unit asks students to explain their transformations as well as use them in a design.\n  \n\n\n\n  NOV 22, 2026\n  \n    Strengthened the rotation and dilation explanations\n    I clarified how rotation changes a point’s position relative to its center and how a dilation scales the center-to-point vector. These explanations connect the coordinate rules to the movement and size changes students see in the visualizations.\n  \n\n\n\n  NOV 20, 2026\n  \n    Framed the transformation unit through visual art\n    I organized the unit around the question, “How can we use geometric transformations to turn mathematical ideas into works of art?” Escher’s patterns, kaleidoscope designs, and an optical-illusion example give students images to observe and discuss as they begin exploring the mathematics.\n  \n\n\n\n  OCT 20, 2026\n  \n    Cover letter and academic summary added\n    Added dedicated Cover Letter and Academic Summary pages, linked from the About page.\n  \n\n\n\n  OCT 19, 2026\n  \n    Lesson 2 added\n    Added the Dilations on the Coordinate Plane interactive lesson to the Lessons page.\n  \n\n\n\n  OCT 19, 2026\n  \n    Welcome and résumé pages updated\n    Refreshed the Welcome and résumé pages with recent updates to my teaching portfolio.\n  \n\n\n\n  OCT 18, 2026\n  \n    First lesson added\n    Published a lesson with resources and activities for students.\n  \n\n\n\n  OCT 18, 2026\n  \n    Website launched\n    Created the homepage and introduced my teaching philosophy."
+  },
+  {
+    "objectID": "index.html#teaching-philosophy",
+    "href": "index.html#teaching-philosophy",
+    "title": "Welcome!",
+    "section": "Teaching Philosophy",
+    "text": "Teaching Philosophy\nI believe students develop a lasting understanding of mathematics when they actively explore ideas, make connections, and construct their own understanding rather than simply memorize procedures or receive answers. Mathematics should be more than finding the correct solution; it should involve understanding why something works, recognizing patterns, asking questions, and thinking critically. I want students to see mathematics as a process of exploration and discovery in which their reasoning is just as important as their answers.\nI also believe learning is most effective when students are actively involved in the educational process. Every student brings different experiences, interests, and ways of thinking into the classroom, and these differences can enrich the learning experience. Through visualization, hands-on activities, mathematical models, and classroom discussions, students can approach concepts from different perspectives and learn from one another. I want to connect mathematics to students’ everyday lives and real-world situations so they can recognize its relevance beyond the classroom. By encouraging collaboration, curiosity, and the exchange of ideas, I hope to create an environment where students feel comfortable sharing their thinking, making mistakes, and learning from their experiences.\nFinally, I believe education should prepare students not only to understand academic content but also to become independent thinkers who can question assumptions and solve meaningful problems. Learning should encourage students to look beyond memorized rules and develop the confidence to approach unfamiliar situations. I value a flexible learning environment where students have opportunities to explore their interests, express their ideas, and develop their own perspectives. Ultimately, my teaching philosophy is centered on creating meaningful learning experiences that help students develop mathematical understanding, curiosity, and the ability to apply what they learn to the world around them."
+  },
+  {
+    "objectID": "index.html#my-role-as-a-teacher",
+    "href": "index.html#my-role-as-a-teacher",
+    "title": "Welcome!",
+    "section": "My Role as a Teacher",
+    "text": "My Role as a Teacher\nI see my role as a teacher as a facilitator of learning who guides students as they explore ideas and develop their understanding. Rather than simply providing answers, I want to encourage students to ask questions, explain their reasoning, and discover solutions through exploration. I believe asking thoughtful questions can be just as important as explaining a concept because it encourages students to reflect on their thinking and make connections independently. My responsibility is to create opportunities for students to engage with mathematics actively while providing the guidance and support they need to succeed.\nAnother important part of my role is recognizing that students have different needs, experiences, and ways of learning. I want to remain flexible in my instruction and adapt my teaching strategies to help students overcome difficulties and develop confidence in their abilities. This means providing clear explanations, using different representations, encouraging collaboration, and addressing misconceptions when they arise. Although I value student independence, I also understand the importance of structure and guidance in the learning process. My goal is to find a balance between allowing students to explore ideas on their own and providing the support they need to develop a deeper understanding of mathematical concepts.\nFinally, I believe being a teacher means being a lifelong learner. Teaching requires continuous reflection, patience, and a willingness to recognize when something is not working. I want to evaluate my lessons, learn from my mistakes, listen to student feedback, and improve my instructional strategies over time. I also want to build a classroom environment where students feel respected, supported, and confident enough to take intellectual risks. Ultimately, I see my role as helping students become independent and critical thinkers who understand that mistakes are part of learning and that challenges are opportunities for growth. I want my students to leave my classroom not only with stronger mathematical skills but also with the confidence and curiosity to continue learning beyond school."
+  },
+  {
+    "objectID": "index.html#explore-the-portfolio",
+    "href": "index.html#explore-the-portfolio",
+    "title": "Welcome!",
+    "section": "Explore the portfolio",
+    "text": "Explore the portfolio\nUse the navigation above to explore my teaching profile, interactive mathematics lessons, and Project-Based Instruction unit. I will add classroom reflections and educational resources as those pages are ready."
+  },
+  {
     "objectID": "lessons.html",
     "href": "lessons.html",
     "title": "Lessons",
     "section": "",
-    "text": "Search lessons\n\nSearch by lesson title or mathematics topic.\n\n\nShowing 2 lessons\n\n\n\n\n\n\n\nHigh school geometry\nRotations on the Coordinate Plane\n\nCreated October 18, 2026\nLast modified October 19, 2026\n\nOpen lesson →\n\n\n\n\n\n\n\nHigh school geometry\nDilations on the Coordinate Plane\n\nCreated October 19, 2026\nLast modified October 19, 2026\n\nOpen lesson →\n\n\n\n\nNo lessons match that search. Try another title or topic."
+    "text": "Search lessons\n\nSearch by lesson title or mathematics topic.\n\n\nShowing 4 lessons\n\n\n\n\n\n\n\nHigh school geometry\nTranslations on the Coordinate Plane\n\nCreated November 26, 2026\nLast modified November 30, 2026\n\nOpen lesson →\n\n\n\n\n\n\n\nHigh school geometry\nReflections on the Coordinate Plane\n\nCreated November 26, 2026\nLast modified November 30, 2026\n\nOpen lesson →\n\n\n\n\n\n\n\nHigh school geometry\nRotations on the Coordinate Plane\n\nCreated October 18, 2026\nLast modified November 22, 2026\n\nOpen lesson →\n\n\n\n\n\n\n\nHigh school geometry\nDilations on the Coordinate Plane\n\nCreated October 19, 2026\nLast modified November 22, 2026\n\nOpen lesson →\n\n\n\n\nNo lessons match that search. Try another title or topic."
   },
   {
     "objectID": "cover-letter.html",
@@ -263,7 +333,7 @@
     "href": "dilations.html#what-to-notice",
     "title": "Dilations on the Coordinate Plane",
     "section": "What to notice",
-    "text": "What to notice\nFor a point (P=(x,y)) and a center of dilation (C=(a,b)), the image is\n[ P’=C+k(P-C),x’=a+k(x-a),y’=b+k(y-b). ]\n\nIf (k&gt;1), the image is enlarged and lies farther from the center.\nIf (0&lt;k&lt;1), the image is reduced and remains on the same side of the center.\nIf (k=1), the image matches the original polygon.\nIf (k=0), every vertex maps to the center.\nIf (k&lt;0), the image lies on the opposite side of the center, with size determined by (|k|)."
+    "text": "What to notice\nFor a point (P=(x,y)) and a center of dilation (C=(a,b)), the image is\n[ P’=C+k(P-C),x’=a+k(x-a),y’=b+k(y-b). ]\nThe vector from the center to a point is multiplied by (k). Its length is multiplied by (|k|); when (k) is negative, its direction reverses and the image lies on the opposite side of the center.\n\nIf (k&gt;1), the image is enlarged and lies farther from the center.\nIf (0&lt;k&lt;1), the image is reduced and remains on the same side of the center.\nIf (k=1), the image matches the original polygon.\nIf (k=0), every vertex maps to the center.\nIf (k&lt;0), the image lies on the opposite side of the center, with size determined by (|k|)."
   },
   {
     "objectID": "dilations.html#explore",
@@ -278,5 +348,54 @@
     "title": "Dilations on the Coordinate Plane",
     "section": "Learning goals",
     "text": "Learning goals\n\nIdentify the center and scale factor of a dilation.\nCalculate image coordinates using a center other than the origin.\nDescribe how positive, fractional, zero, and negative scale factors affect a figure.\nCompare a polygon with its image and explain which distances change by the scale factor."
+  },
+  {
+    "objectID": "translations.html",
+    "href": "translations.html",
+    "title": "Translations on the Coordinate Plane",
+    "section": "",
+    "text": "Translations move figures without turning or resizing them. Explore how horizontal and vertical movements change coordinates while keeping the figure’s shape, size, and orientation."
+  },
+  {
+    "objectID": "translations.html#learning-objectives",
+    "href": "translations.html#learning-objectives",
+    "title": "Translations on the Coordinate Plane",
+    "section": "Learning Objectives",
+    "text": "Learning Objectives\nBy the end of this lesson, students should be able to:\n\nUnderstand translations as movements of figures on the coordinate plane.\nIdentify horizontal and vertical translations.\nApply translation rules to individual points and geometric figures.\nDetermine image coordinates after a translation.\nExplain which properties remain unchanged after a translation."
+  },
+  {
+    "objectID": "translations.html#what-is-a-translation",
+    "href": "translations.html#what-is-a-translation",
+    "title": "Translations on the Coordinate Plane",
+    "section": "What Is a Translation?",
+    "text": "What Is a Translation?\nA translation moves every point of a figure the same distance and in the same direction. Each point follows the same vector, so the figure slides without turning or changing size.\nThe general rule is\n[ (x,y)(x+a,y+b). ]\nHere, (a) is the horizontal movement and (b) is the vertical movement. A positive (a) moves points right; a negative (a) moves them left. A positive (b) moves points up; a negative (b) moves them down. A zero component means there is no movement in that direction."
+  },
+  {
+    "objectID": "translations.html#explore-a-translation",
+    "href": "translations.html#explore-a-translation",
+    "title": "Translations on the Coordinate Plane",
+    "section": "Explore a Translation",
+    "text": "Explore a Translation\nPredict where each vertex will move before changing either slider. The blue triangle is the original figure; the red triangle is its image. Arrows connect corresponding vertices and show their shared translation vector.\n\n  \n    \n      \n        Horizontal movement, a\n        3\n      \n      \n    \n    \n      \n        Vertical movement, b\n        2\n      \n      \n    \n    Translation rule: (x, y) → (x + 3, y + 2)\n    Reset translation\n  \n\n  Adjust a and b to explore the translation.\n\n  \n    Coordinate plane showing a translated triangle\n    A blue triangle and its red translated image appear on a labeled coordinate grid. Arrows connect corresponding vertices.\n    \n      \n        \n      \n    \n    \n    \n    \n    \n  \n\n  \n    Original figure\n    Translated image\n    Translation vector\n  \n\n  \n    Corresponding coordinates\n    \n  \n\n\n\nThis interactive tool needs JavaScript enabled in your browser."
+  },
+  {
+    "objectID": "translations.html#guided-examples",
+    "href": "translations.html#guided-examples",
+    "title": "Translations on the Coordinate Plane",
+    "section": "Guided Examples",
+    "text": "Guided Examples\n\nTranslate a Point\nTranslate (P(-2,3)) by ((4,-1)). Add 4 to the x-coordinate and subtract 1 from the y-coordinate:\n[ P(-2,3)P’(-2+4,3-1)=P’(2,2). ]\n\n\nTranslate a Triangle\nTriangle (ABC) has vertices (A(1,1)), (B(3,1)), and (C(2,3)). Translate it 2 units right and 1 unit up, so the rule is ((x,y)(x+2,y+1)):\n\n(A(1,1)A’(3,2))\n(B(3,1)B’(5,2))\n(C(2,3)C’(4,4))\n\n\n\nFind the Rule From Corresponding Points\nPoint (M(-1,2)) maps to (M’(3,-2)). Compare coordinates: (3-(-1)=4) and (-2-2=-4). The translation vector is ((4,-4)), so the rule is ((x,y)(x+4,y-4))."
+  },
+  {
+    "objectID": "translations.html#try-it",
+    "href": "translations.html#try-it",
+    "title": "Translations on the Coordinate Plane",
+    "section": "Try It",
+    "text": "Try It\n\nPredict the image of (Q(2,-3)) under the rule ((x,y)(x-5,y+2)). Check your answer by following the same changes on the graph.\nUse the interactive triangle. Set (a=-2) and (b=3). Before checking the readout, calculate where each vertex will land.\nIf an image point is (R’(6,1)) after the translation ((x,y)(x+4,y-3)), work backward to find (R).\nCompare the side lengths and orientation of the blue and red figures. Explain what stayed the same."
+  },
+  {
+    "objectID": "translations.html#what-a-translation-preserves",
+    "href": "translations.html#what-a-translation-preserves",
+    "title": "Translations on the Coordinate Plane",
+    "section": "What a Translation Preserves",
+    "text": "What a Translation Preserves\nBecause every point moves by the same vector, the difference between any two points stays the same. A translation therefore preserves:\n\nDistances between points and side lengths.\nAngle measures.\nShape and size.\nOrientation; the figure does not turn or flip.\nParallelism; parallel sides remain parallel.\n\nTranslations are useful for making repeating patterns: the same shape can be shifted across a plane while retaining its structure.\n← Back to Lessons"
   }
 ]
