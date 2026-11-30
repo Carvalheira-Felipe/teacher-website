@@ -790,7 +790,7 @@ a:hover {
 }
 
 .artifact-slide {
-  flex: 0 0 clamp(260px, 34vw, 390px);
+  flex: 0 0 clamp(230px, 27vw, 320px);
   min-width: 0;
   margin: 0;
   overflow: hidden;
@@ -821,7 +821,7 @@ a:hover {
 .artifact-open img {
   display: block;
   width: 100%;
-  height: clamp(270px, 36vw, 380px);
+  height: clamp(200px, 28vw, 290px);
   object-fit: contain;
 }
 
@@ -867,6 +867,16 @@ a:hover {
 
 .artifact-gallery-arrow:hover {
   background: var(--portfolio-paper);
+}
+
+.artifact-gallery-arrow:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.artifact-gallery-arrow:disabled:hover {
+  background: var(--portfolio-white);
 }
 
 .artifact-lightbox {
@@ -1088,7 +1098,7 @@ a:hover {
 .artwork-card img {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: clamp(210px, 27vw, 320px);
   object-fit: contain;
   background: #fff;
 }
@@ -1965,7 +1975,11 @@ a:hover {
   }
 
   .artifact-slide {
-    flex-basis: min(78vw, 340px);
+    flex-basis: min(72vw, 280px);
+  }
+
+  .artifact-open img {
+    height: min(58vw, 230px);
   }
 
   .artifact-gallery {
