@@ -185,7 +185,7 @@ for (i in seq_along(artifact_assets)) {
 <img class="artifact-lightbox-image" src="" alt="">
 </dialog>
 
-<script src="field-placement-gallery.js" defer></script>
+<script src="field-placement-gallery.js?v=gallery-layout-20261130" defer></script>
 
 [← Back to Project-Based Instruction](pbi.qmd)
 
